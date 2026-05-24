@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lunaris | Plan Your Universe Quietly</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Header & Welcome -->
+        <header>
+            <h1>Lunaris</h1>
+            <p class="subtitle">Plan your universe quietly.</p>
+            <p class="welcome-msg">Hoş geldin, kullanıcı! Bugün görevlerini sakin ve düzenli bir şekilde planlayabilirsin.</p>
+            
+            <!-- İstatistik Kartları -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <p class="stat-label">Toplam Görev</p>
+                    <p id="stat-total" class="stat-value">0</p>
+                </div>
+                <div class="stat-card">
+                    <p class="stat-label">Tamamlanan</p>
+                    <p id="stat-completed" class="stat-value">0</p>
+                </div>
+                <div class="stat-card">
+                    <p class="stat-label">Bekleyen</p>
+                    <p id="stat-pending" class="stat-value">0</p>
+                </div>
+                <div class="stat-card">
+                    <p class="stat-label">Başarı Oranı</p>
+                    <p id="stat-percent" class="stat-value">0%</p>
+                    <div class="progress-container">
+                        <div id="progress-bar"></div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Görev Ekleme Formu -->
+        <section class="task-form-container">
+            <h2 class="form-title">Yeni Bir Görev Ekle</h2>
+            <form id="todo-form">
+                <div class="grid-form">
+                    <div class="input-group">
+                        <label for="task-title">Görev Başlığı *</label>
+                        <input type="text" id="task-title" placeholder="Ne yapılması gerekiyor?" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="task-category">Etiket</label>
+                        <select id="task-category">
+                            <option value="Kişisel">Kişisel</option>
+                            <option value="İş">İş</option>
+                            <option value="Ev">Ev</option>
+                            <option value="Ödev">Ödev</option>
+                            <option value="Acil">Acil</option>
+                        </select>
+                    </div>
+                    <div class="input-group">
+                        <label for="task-date">Son Tarih</label>
+                        <input type="date" id="task-date">
+                    </div>
+                    <textarea id="task-note" placeholder="Detay eklemek ister misin? (isteğe bağlı)"></textarea>
+                    <button type="submit" class="btn-submit">Görevi Oluştur</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Görev Listesi Area -->
+        <section>
+            <h2 class="form-title">Yapılacaklar</h2>
+            <div id="task-list" class="task-list">
+                <!-- JS tarafından doldurulacak -->
+                <div class="empty-state" style="text-align: center; padding: 40px; color: #5F6368;">
+                    <i data-lucide="clipboard-list" style="width: 48px; height: 48px; margin-bottom: 15px;"></i>
+                    <p>Henüz bir görev eklenmemiş. Harika bir başlangıç yap!</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Toast Bildirimleri -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="script.js"></script>
+    <script>
+        // Lucide ikonlarını başlat
+        lucide.createIcons();
+    </script>
+</body>
+</html>

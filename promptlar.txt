@@ -1,0 +1,18 @@
+# GELİŞTİRME PROMPTLARI (PROMPTLAR.TXT)
+
+Bu dosyada, uygulamanın geliştirilme sürecinde kullanılan temel yapay zeka komutları yer almaktadır.
+
+1. PROJE PLANLAMA PROMPTU:
+"Bir yapılacaklar listesi uygulaması geliştirmek istiyorum. HTML, CSS ve JavaScript kullanılacak. Notion benzeri, modern ve sade bir tasarım olmalı. Proje planı ve iş akışı oluştur."
+
+2. TASARIM SİSTEMİ PROMPTU:
+"Belirlenen renk paleti ve tipografi referanslarını (Playfair Display & Inter) kullanarak modern bir CSS tasarım sistemi oluştur. Geniş boşluklar, yuvarlak köşeler ve premium bir his sağla."
+
+3. CORE LOGIC PROMPTU:
+"JavaScript ile görev ekleme, silme, güncelleme ve tamamlama mantığını kur. Verileri localStorage'da sakla. İstatistikleri (toplam, tamamlanan, yüzde) anlık olarak hesapla ve arayüzü güncelle."
+
+4. UI COMPONENTS PROMPTU:
+"Görevler için modern kart yapıları oluştur. Etiketleri pill/badge görünümünde renklendir. İşlem butonları (sil, düzenle, tamamla) için Lucide ikonlarını kullan."
+
+5. VALIDATION & FEEDBACK PROMPTU:
+"Boş başlık girişini engelle. Başarılı ve hatalı işlemler için ekranın sağ alt köşesinde kayarak çıkan 'soft toast' bildirimleri oluştur."

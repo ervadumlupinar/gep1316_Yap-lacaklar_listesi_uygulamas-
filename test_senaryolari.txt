@@ -1,0 +1,37 @@
+# TEST SENARYOLARI (TEST_SENARYOLARI.TXT)
+
+Uygulamanın doğru çalıştığını doğrulamak için aşağıdaki test adımlarını uygulayınız.
+
+---
+
+## TEST 1: GÖREV EKLEME VE DOĞRULAMA
+1. Uygulamayı tarayıcıda açın.
+2. "Görev Başlığı" alanını boş bırakarak "Görevi Oluştur" butonuna basın.
+   - **Beklenen Sonuç:** "Görev başlığı boş olamaz!" uyarısı görülmeli.
+3. Geçerli bir başlık, etiket ve tarih girip kaydedin.
+   - **Beklenen Sonuç:** Görev listede en üstte görünmeli ve "Başarıyla eklendi" mesajı çıkmalı.
+
+## TEST 2: GÖREV TAMAMLAMA VE İSTATİSTİKLER
+1. Listeden bir görevin yanındaki yuvarlak ikonuna (Tamamla) basın.
+   - **Beklenen Sonuç:** Görevin başlığı çizilmeli ve kartın rengi değişmeli.
+2. İstatistik panelindeki "Tamamlanan" sayısının arttığını ve "Başarı Oranı" çubuğunun ilerlediğini kontrol edin.
+   - **Beklenen Sonuç:** İstatistikler anlık güncellenmeli.
+
+## TEST 3: GÖREV GÜNCELLEME
+1. Bir görevin yanındaki "Düzenle" (Kalem) ikonuna basın.
+2. Açılan pencerede başlığı değiştirin ve onaylayın.
+   - **Beklenen Sonuç:** Karttaki bilgiler anında güncellenmeli.
+
+## TEST 4: GÖREV SİLME
+1. Bir görevin yanındaki "Sil" (Çöp Kutusu) ikonuna basın.
+2. Çıkan onay kutusuna "Tamam" deyin.
+   - **Beklenen Sonuç:** Görev listeden kalkmalı ve istatistikler azalmalı.
+
+## TEST 5: VERI KALICILIĞI (LOCALSTORAGE)
+1. Birkaç görev ekleyin (bazılarını tamamlayın).
+2. Tarayıcı sayfasını yenileyin (F5).
+   - **Beklenen Sonuç:** Tüm görevler ve istatistikler bıraktığınız şekilde kalmalı.
+
+## TEST 6: RESPONSIVE (MOBIL) KONTROL
+1. Tarayıcı penceresini daraltın veya Geliştirici Araçları'ndan mobil görünümü açın.
+   - **Beklenen Sonuç:** Kartlar alt alta düzgünce sıralanmalı ve yazılar okunabilir kalmalı.

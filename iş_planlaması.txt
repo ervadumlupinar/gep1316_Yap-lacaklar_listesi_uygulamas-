@@ -1,0 +1,109 @@
+# PROJE VE İŞ PLANLAMASI: MODERN TODO UYGULAMASI
+
+Bu doküman, "Notion-Like" Modern Yapılacaklar Listesi uygulamasının geliştirme sürecini adım adım tanımlar.
+
+---
+
+## BÖLÜM 1: PROJE PLANLAMASI
+
+**Proje Adı:** ZenTask / Notion-Style ToDo
+**Teknoloji:** HTML5, CSS3 (Vanilla), JavaScript (ES6+), localStorage
+**Tema:** Modern, Minimalist, Sade ve Premium (Notion Estetiği)
+
+### Temel Hedefler:
+- Kullanıcı dostu, yüksek estetik değerli bir arayüz.
+- Görevlerin kolayca eklenmesi, düzenlenmesi ve takibi.
+- Verilerin tarayıcı kapansada silinmemesi (Kalıcılık).
+- Hatasız ve doğrulanmış veri girişi.
+
+---
+
+## BÖLÜM 2: DETAYLI İŞ PLANLAMASI (12 AŞAMA)
+
+### 1. Dosya Yapısının Kurulması
+Projenin düzenli çalışması için gerekli dosya ve klasör mimarisi oluşturulacak:
+- `index.html`: Uygulamanın ana iskeleti.
+- `style.css`: Modern tasarım sistemi ve stiller.
+- `script.js`: Uygulama mantığı ve veri yönetimi.
+- `planlama.txt`: Proje hedefleri ve genel plan.
+- `promptlar.txt`: Geliştirme sürecinde kullanılan yapay zeka komutları.
+- `test_senaryolari.txt`: Kalite kontrol için test adımları.
+
+### 2. HTML İskeletinin Hazırlanması
+Sayfanın anlamsal (semantic) yapısı aşağıdaki bloklarla kurulacak:
+- **Karşılama Alanı:** Başlık ve kullanıcıya özel mesaj.
+- **İstatistik Kartları:** Toplam, Tamamlanan, Bekleyen sayıları ve % göstergesi.
+- **Görev Ekleme Formu:** Başlık, Not, Etiket ve Tarih giriş alanları.
+- **Görev Listeleme Alanı:** Kartların (Task Cards) ekleneceği ana konteyner.
+- **Buton Alanları:** Görev ekle, filtrele ve yönetim butonları.
+
+### 3. CSS Tasarım Sisteminin Hazırlanması
+Görsel bütünlük için modern bir tasarım dili oluşturulacak:
+- **Renk Değişkenleri:** Pastel tonlar, Notion grileri ve vurgu renkleri.
+- **Tipografi Ayarları:** Modern sans-serif yazı tipleri (Inter/Roboto).
+- **Kart Tasarımı:** Yuvarlak köşeli, hafif gölgeli (soft shadow) ve ferah boşluklu yapılar.
+- **Etiket Tasarımı:** Renkli "pill" (hap) görünümünde badge yapısı.
+- **Buton Tasarımı:** Modern state (hover/active) efektleri.
+- **Responsive Düzen:** Mobil ve masaüstü cihazlara uyumlu tasarım.
+
+### 4. JavaScript Temel Veri Yapısının Kurulması
+Uygulamanın beyni olan JS kısmı yapılandırılacak:
+- `tasks` adında global bir dizi (array) oluşturulacak.
+- Her görev için benzersiz `id` (timestamp/UUID) sistemi.
+- `localStorage` entegrasyonu (Veri okuma/yazma fonksiyonları).
+
+### 5. Görev Ekleme Sistemi
+Kullanıcıdan veri alma ve doğrulama süreci:
+- Form verilerinin objeye dönüştürülmesi.
+- **Validasyon:** Boş başlık kontrolü ve tarih formatı kontrolü.
+- Görevin `tasks` dizisine eklenmesi ve listenin güncellenmesi.
+- İşlem sonrası "Başarıyla Eklendi" bildirimi.
+
+### 6. Görev Listeleme Sistemi
+Verilerin görsele dökülmesi:
+- `renderTasks()` fonksiyonu ile dizi verilerinin HTML kartlarına dönüştürülmesi.
+- Etiketlerin kategorilerine göre renkli sınıflarla (class) işaretlenmesi.
+- Tamamlanan görevlerin soluklaşması veya uzerinin çizilmesi gibi görsel efektler.
+
+### 7. Görev Yönetimi
+İnteraktif işlemler:
+- **Tamamlama:** Durumun (status) toggle (aç/kapat) edilmesi.
+- **Güncelleme:** Mevcut görev bilgilerinin modal veya inline formla düzenlenmesi.
+- **Silme:** Görevin diziden ve DOM'dan kaldırılması.
+- **Onay:** Silme öncesi kullanıcıya "Emin misiniz?" onay penceresi.
+
+### 8. İstatistik Sistemi
+Dinamik dashboard yönetimi:
+- Görev sayısı değiştikçe toplam, tamamlanan ve bekleyen sayıların anlık güncellenmesi.
+- Tamamlanma oranının (%) hesaplanması.
+- İlerleme çubuğunun (Progress Bar) görsel olarak güncellenmesi.
+
+### 9. Hata Kontrolü ve Kullanıcı Mesajları
+Hata yönetimi ve geribildirim:
+- Hatalı girişlerde kullanıcıya kırmızı/uyarı mesajları.
+- Başarılı işlemlerde (Ekleme/Silme/Güncelleme) "Soft Toast" mesajları.
+- Boş liste durumunda kullanıcıya bilgilendirme ekranı.
+
+### 10. Tasarım İyileştirme Aşaması (Polishing)
+Son dokunuşlar:
+- Verilecek referans renk paletinin tüm uygulamaya yedirilmesi.
+- Tipografi hiyerarşisinin (H1, H2, body) netleştirilmesi.
+- Notion benzeri sade, beyaz ve düzenli görünümün mükemmelleştirilmesi.
+
+### 11. Test Aşaması
+Uygulamanın kararlılığının ölçülmesi:
+- **Senaryo 1:** Boş başlık ile görev ekleme denemesi (Hata vermeli).
+- **Senaryo 2:** Geçerli verilerle 5 farklı görev ekleme.
+- **Senaryo 3:** Bir görevi güncelleme ve değişikliği doğrulama.
+- **Senaryo 4:** Görev tamamlama ve istatistiklerin değişimi.
+- **Senaryo 5:** localStorage testi (Sayfa yenilendiğinde veriler duruyor mu?).
+
+### 12. Teslim Hazırlığı
+Projenin son hali:
+- Kodların yorum satırlarıyla açıklanması.
+- `promptlar.txt` dosyasının doldurulması.
+- `test_senaryolari.txt` dosyasının hazırlanması.
+- Genel raporun ve ekran görüntülerinin dokümante edilmesi.
+
+---
+*İş planı onaylandığında kodlama sürecine geçilecektir.*
